@@ -16,6 +16,3 @@ AI graduate with hands-on experience in machine learning and data science. Built
 - **[Pokemon RAG System](https://github.com/Abhiram291/Pokemon-rag)** — LLM-based retrieval system of intricate pokemon data.
 - **[Crowd Anomaly Detection](https://github.com/YelavarthiLalitya/Crowd-Anomaly-Detection)** — Computer vision model for detecting anomalies in crowd data (Collaborated with https://github.com/YelavarthiLalitya)
 
-## 📊 GitHub Stats
-![](https://streak-stats.demolab.com/?user=Abhiram291&theme=blue_navy&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Abhiram291&theme=blue_navy&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
